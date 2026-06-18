@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
 <meta name="theme-color" content="#534AB7"/>
 <title>LENTERA — Literasi, Empati, dan Nalar Era Digital</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,9 +43,7 @@ button{cursor:pointer;border:none;background:none;font:inherit;color:inherit}
    APP SHELL
 ════════════════════════════════ */
 .app {
-  display: grid;
-  grid-template-columns: var(--sidebar-w) 1fr;
-  grid-template-rows: 1fr;
+  display: block;
   min-height: 100vh;
 }
 
@@ -183,7 +181,7 @@ button{cursor:pointer;border:none;background:none;font:inherit;color:inherit}
 .eyebrow { font-size: 10px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--pl); margin-bottom: 6px; }
 .h1 { font-family: var(--ff-d); font-size: clamp(26px, 4vw, 40px); font-weight: 700; line-height: 1.15; letter-spacing: -1px; }
 .h1 em { font-style: italic; color: var(--pl); }
-.sub { color: var(--tx2); margin-top: 10px; font-size: 14px; max-width: 600px; line-height: 1.65; }
+.sub { color: var(--tx2); margin-top: 10px; font-size: 14px; max-width: 800px; line-height: 1.65; }
 
 /* ════════════════════════════════
    DASHBOARD
@@ -287,7 +285,7 @@ button{cursor:pointer;border:none;background:none;font:inherit;color:inherit}
 /* ════════════════════════════════
    EMPATHY
 ════════════════════════════════ */
-.emp-wrap { max-width: 900px; }
+.emp-wrap { max-width: 900px; margin: 0 auto; }
 .dil-card {
   background:linear-gradient(135deg,var(--bg3) 0%,rgba(83,74,183,.07) 100%);
   border:1px solid var(--b2);border-radius:24px;padding:40px 30px;
@@ -441,6 +439,7 @@ body::before { content:'';position:fixed;top:-300px;left:-300px;width:800px;heig
   .btn { width: 100%; justify-content: center; }
   .fx.gap3.aic.wf > div { width: 100%; } /* make buttons full width on small mobile */
   .ph { margin-bottom: 24px; }
+  .mbub { max-width: 90%; }
   .chat-wrap { height: 60vh; }
   .dil-card { padding: 30px 20px; }
   .toasts { right: 16px; left: 16px; top: auto; bottom: 20px; align-items: stretch; }
