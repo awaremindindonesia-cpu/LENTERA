@@ -1100,7 +1100,7 @@ async function sendMsg(){
 }
 
 async function callAPI(){
-  const apiKey = "AQ.Ab8RN6Id5-1Ert4R5dnW3Fgyhwh32JmOVp9g1Tj8QkbzEkWdSQ"; // API Key otomatis disediakan oleh runtime
+  const apiKey = "AQ.Ab8RN6Jx1E1e3_n-9PCfKXPLJhmKVl2ufdrgoJoxDePICQbdMQ"; // API Key otomatis disediakan oleh runtime
   if(!apiKey){
     // Fallback demo jika environment tidak menyediakan key
     await new Promise(r=>setTimeout(r,800+Math.random()*600));
